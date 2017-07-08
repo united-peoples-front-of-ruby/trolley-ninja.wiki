@@ -4,3 +4,4 @@ Articles
 * [Tweet this](https://codepen.io/souldreamer/pen/WQZoam)
 * [Android Webapps Guide](https://developer.android.com/guide/webapps/index.html)
 * [Twitter SSO](https://dev.twitter.com/oauth/overview/single-user)
+* [Twitter gem](https://rubygems.org/gems/twitter/versions/5.16.0)
