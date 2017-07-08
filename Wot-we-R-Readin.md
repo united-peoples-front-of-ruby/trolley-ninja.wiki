@@ -3,3 +3,4 @@ Articles
 * [capturing images](https://www.html5rocks.com/en/tutorials/getusermedia/intro/)
 * [Tweet this](https://codepen.io/souldreamer/pen/WQZoam)
 * [Android Webapps Guide](https://developer.android.com/guide/webapps/index.html)
+* [Twitter SSO](https://dev.twitter.com/oauth/overview/single-user)
