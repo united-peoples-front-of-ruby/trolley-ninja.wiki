@@ -6,6 +6,5 @@
 * [Twitter SSO](https://dev.twitter.com/oauth/overview/single-user)
 * [Twitter gem](https://rubygems.org/gems/twitter/versions/5.16.0)
 
-***
-Styling guides
+## Styling guides
 * [If the CSS gets too large, observe ITCSS](http://www.creativebloq.com/web-design/manage-large-css-projects-itcss-101517528)
